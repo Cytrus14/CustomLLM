@@ -1,0 +1,22 @@
+[project]
+name = "fennecllm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.14.*"
+dependencies = [
+  "flash-attn @ https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.8/flash_attn-2.8.3%2Bcu130torch2.9-cp314-cp314-linux_x86_64.whl",
+  "huggingface-hub",
+  "pandas",
+  "pyarrow",
+  "matplotlib",
+  "safetensors",
+  "tokenizers",
+  "torch",
+  "tqdm",
+]
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu130"
+
